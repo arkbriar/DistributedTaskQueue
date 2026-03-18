@@ -1,1 +1,16 @@
+# macOS
 .DS_Store
+
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
